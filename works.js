@@ -118,7 +118,21 @@ window.SECTIONS = [
         type: "Short Story",
         description: "Philosophical literary fiction with psychological, existential, and tragic elements.",
         image: "assets/image18.jpeg",
-        url: "https://www.meer.com/en/108384-picking-rocks-with-virginia-woolf"
+                url: "https://www.meer.com/en/108384-picking-rocks-with-virginia-woolf"
+      },
+      {
+        title: "When Silence Becomes Forever",
+        type: "Short Story",
+        description: "Literary psychological fiction exploring grief, denial, emotional attachment, and the inability to accept loss.",
+        image: "assets/image22.jpeg",
+        url: "https://www.meer.com/en/109343-when-silence-becomes-forever"
+      },
+      {
+        title: "The Man Who Brought Flowers Every Day",
+        type: "Short Story",
+        description: "Dark psychological fiction with elements of obsession, possessiveness, domestic abuse, and tragedy.",
+        image: "assets/image23.jpeg",
+        url: "https://www.meer.com/en/109864-the-man-who-brought-flowers-every-day"
       }
     ]
   },
@@ -216,8 +230,16 @@ window.SECTIONS = [
         type: "Game · Writer",
         status: "In Development",
         description: "",
-        image: "assets/image21.jpeg",
+                image: "assets/image21.jpeg",
         url: ""
+      },
+      {
+        title: "The Last Tea House",
+        type: "Game · Writer",
+        status: "In Development",
+        description: "",
+        image: "assets/image24.jpeg",
+        url: "https://www.stopwatchgames.com/games"
       }
     ]
   }
