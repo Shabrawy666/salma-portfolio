@@ -19,7 +19,7 @@ window.SITE = {
   socials: [
     { label: "LinkedIn", url: "https://www.linkedin.com/in/salma-ahmed-40198a1a2" },
     { label: "Instagram", url: "https://www.instagram.com/salma.ulven" },
-    { label: "Non-Fiction Portfolio", url: "https://linktr.ee/SalmaAhmedwriter" }
+    { label: "Non-Fiction Portfolio", url: "https://salma-nonfiction-portfolio.vercel.app/" }
   ],
   imageNotice: "Cover images are shown for presentation purposes only. Salma Ahmed does not own the copyrights to these images; all rights belong to their respective owners."
 };
