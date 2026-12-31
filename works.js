@@ -132,7 +132,14 @@ window.SECTIONS = [
         type: "Short Story",
         description: "Dark psychological fiction with elements of obsession, possessiveness, domestic abuse, and tragedy.",
         image: "assets/image23.jpeg",
-        url: "https://www.meer.com/en/109864-the-man-who-brought-flowers-every-day"
+                url: "https://www.meer.com/en/109864-the-man-who-brought-flowers-every-day"
+      },
+      {
+        title: "The Writer Replaced by Artificial Intelligence",
+        type: "Short Story",
+        description: "Psychological speculative fiction with dystopian, existential, and thriller elements.",
+        image: "assets/image25.jpeg",
+        url: "https://www.meer.com/en/111688-the-writer-replaced-by-artificial-intelligence"
       }
     ]
   },
